@@ -7,7 +7,7 @@ using System.Linq;
 using System.Text;
 using System.Threading.Tasks;
 
-namespace QST.ECommerce.Infrastructure.Configurations
+namespace QST.ECommerce.Infrastructure.Configurations.Catalog
 {
     public class CateogryConfig : IEntityTypeConfiguration<Category>
     {

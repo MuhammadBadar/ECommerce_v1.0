@@ -23,6 +23,9 @@ builder.Services.AddDbContext<CatalogDbContext>(
 builder.Services.AddScoped<ICatalogService, CatalogService>(); // Application Layer: This line will initialize Product Service which is inside Appliaction Layer
 builder.Services.AddScoped<ICatalogRepository, CatalogRepository>(); // Infrastructure Layer
 
+builder.Services.AddScoped<ICustomerService, CustomerService>(); // Application Layer: This line will initialize Product Service which is inside Appliaction Layer
+builder.Services.AddScoped<ICustomerRepository, CustomerRepository>(); // Infrastructure Layer
+
 //builder.Services.AddScoped<IDepartmentService, DepartmentService>(); // This line will intialize the Object of DepartmentService through Constructor Injection
 //builder.Services.AddScoped<IDepartmentRepository, DepartmentRepository>(); // Infrastructure Layer
 

@@ -8,7 +8,7 @@ using Microsoft.EntityFrameworkCore;
 using Microsoft.EntityFrameworkCore.Metadata.Builders;
 using QST.ECommerce.Domain.Catalogue;
 
-namespace QST.ECommerce.Infrastructure.Configurations;
+namespace QST.ECommerce.Infrastructure.Configurations.Catalog;
 
 // Class to Map Product Entity with the Underlying Database Table (Product)
 // Purpose: Mapt Entity with Table plus apply necessary Database Level Validations

@@ -7,7 +7,7 @@ using System.Linq;
 using System.Text;
 using System.Threading.Tasks;
 
-namespace QST.ECommerce.Infrastructure.Configurations;
+namespace QST.ECommerce.Infrastructure.Configurations.Catalog;
 public class DepartmentConfig : IEntityTypeConfiguration<Department>
 {
     public void Configure(EntityTypeBuilder<Department> builder)
