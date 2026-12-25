@@ -6,7 +6,7 @@
   },
   "newProjectRoot": "projects",
   "projects": {
-    "ECommerce": {
+    "ECommerceApp": {
       "projectType": "application",
       "schematics": {},
       "root": "",
@@ -64,10 +64,10 @@
           "builder": "@angular/build:dev-server",
           "configurations": {
             "production": {
-              "buildTarget": "ECommerce:build:production"
+              "buildTarget": "ECommerceApp:build:production"
             },
             "development": {
-              "buildTarget": "ECommerce:build:development"
+              "buildTarget": "ECommerceApp:build:development"
             }
           },
           "defaultConfiguration": "development"
