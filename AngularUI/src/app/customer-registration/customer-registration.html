@@ -1,0 +1,65 @@
+
+<form (submit)="onRegister($event)">
+
+  <!-- <h2>Create Your Account</h2> -->
+  <p class="subtitle">Please enter your details to register.</p>
+
+  <label>Full Name</label>
+  <input
+    type="text"
+    placeholder="Enter your full name"
+    [formField]="customerForm.fullName"
+  />
+
+  @if (customerForm.fullName().touched() &&
+       customerForm.fullName().invalid()) {
+    @for (error of customerForm.fullName().errors(); track error) {
+      <p class="error">{{ error.message }}</p>
+    }
+  }
+
+  <label>Email Address</label>
+  <input
+    type="email"
+    placeholder="Enter your email"
+    [formField]="customerForm.email"
+  />
+
+  @if (customerForm.email().touched() &&
+       customerForm.email().invalid()) {
+    @for (error of customerForm.email().errors(); track error) {
+      <p class="error">{{ error.message }}</p>
+    }
+  }
+
+  <label>Password</label>
+  <input
+    type="password"
+    placeholder="Create a password"
+    [formField]="customerForm.password"
+  />
+
+  @if (customerForm.password().touched() &&
+       customerForm.password().invalid()) {
+    @for (error of customerForm.password().errors(); track error) {
+      <p class="error">{{ error.message }}</p>
+    }
+  }
+
+  <button type="submit" [disabled]="isSubmitting()">
+    @if (isSubmitting()) {
+      Registering...
+    } @else {
+      Register
+    }
+  </button>
+
+  @if (successMessage()) {
+    <p class="success">{{ successMessage() }}</p>
+  }
+
+  @if (errorMessage()) {
+    <p class="error">{{ errorMessage() }}</p>
+  }
+
+</form>
