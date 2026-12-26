@@ -11,6 +11,7 @@ import { Settings } from './settings/settings';
 import { DepartmentComponent } from './department/department.component';
 import { Brand } from './brand/brand';
 import { CustomerRegistration } from './customer-registration/customer-registration';
+import { ProductRegisteration } from './product-registeration/product-registeration';
 
 export const routes: Routes = [
   {
@@ -33,6 +34,10 @@ export const routes: Routes = [
       {
         path: 'products',
         component: Products
+      },
+      {
+        path: 'productregisteration',
+        component: ProductRegisteration
       },
       {
         path: 'orders',

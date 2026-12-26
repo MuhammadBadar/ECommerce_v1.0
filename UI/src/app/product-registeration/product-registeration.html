@@ -1,0 +1,50 @@
+<form (submit)="onRegister($event)">
+  <p class="subtitle">Please enter the product-details to register.</p>
+
+  <label>Product ID</label>
+  <input type="text" placeholder="Enter the product ID" [formField]="productForm.productId" />
+
+  @if (productForm.productId().touched() && productForm.productId().invalid()) {
+    @for (error of productForm.productId().errors(); track error) {
+      <p class="error">{{ error.message }}</p>
+    }
+  }
+
+  <label>Product Name</label>
+  <input type="text" placeholder="Enter product name" [formField]="productForm.productName" />
+
+  @if (productForm.productName().touched() && productForm.productName().invalid()) {
+    @for (error of productForm.productName().errors(); track error) {
+      <p class="error">{{ error.message }}</p>
+    }
+  }
+
+  <label>Product Description</label>
+  <input
+    type="text"
+    placeholder="Write product description"
+    [formField]="productForm.productDescription"
+  />
+
+  @if (productForm.productDescription().touched() && productForm.productDescription().invalid()) {
+    @for (error of productForm.productDescription().errors(); track error) {
+      <p class="error">{{ error.message }}</p>
+    }
+  }
+
+  <button type="submit" [disabled]="isSubmitting()">
+    @if (isSubmitting()) {
+      Registering...
+    } @else {
+      Register
+    }
+  </button>
+
+  @if (successMessage()) {
+    <p class="success">{{ successMessage() }}</p>
+  }
+
+  @if (errorMessage()) {
+    <p class="error">{{ errorMessage() }}</p>
+  }
+</form>

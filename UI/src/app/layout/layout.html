@@ -1,71 +1,37 @@
 <div><h2>Layout Component Top</h2></div>
 <div class="app-layout">
-
   <!-- Sidebar -->
   <aside class="sidebar">
-
-    <div class="logo">
-      ECommerceApp
-    </div>
+    <div class="logo">ECommerceApp</div>
 
     <nav class="menu">
+      <a routerLink="/dashboard" routerLinkActive="active"> Dashboard </a>
 
-      <a routerLink="/dashboard"
-         routerLinkActive="active">
-        Dashboard
-      </a>
+      <a routerLink="/home" routerLinkActive="active"> Home </a>
 
-      <a routerLink="/home"
-         routerLinkActive="active">
-        Home
-      </a>
+      <a routerLink="/products" routerLinkActive="active"> Products </a>
+      <a routerLink="/productregisteration" routerLinkActive="active"> Product Registeration </a>
 
-      <a routerLink="/products"
-         routerLinkActive="active">
-        Products
-      </a>
+      <a routerLink="/orders" routerLinkActive="active"> Orders </a>
 
-      <a routerLink="/orders"
-         routerLinkActive="active">
-        Orders
-      </a>
+      <a routerLink="/customers" routerLinkActive="active"> Customers </a>
 
-      <a routerLink="/customers"
-         routerLinkActive="active">
-        Customers
-      </a>
+      <a routerLink="/customerregistration" routerLinkActive="active"> Customer Registration </a>
 
-     <a routerLink="/customerregistration"
-         routerLinkActive="active">
-        Customer Registration
-      </a>
+      <a routerLink="/categories" routerLinkActive="active"> Categories </a>
 
-      <a routerLink="/categories"
-         routerLinkActive="active">
-        Categories
-      </a>
-
-      <a routerLink="/settings"
-         routerLinkActive="active">
-        Settings
-      </a>
-
+      <a routerLink="/settings" routerLinkActive="active"> Settings </a>
     </nav>
-
   </aside>
-
 
   <!-- Main Content -->
   <main class="main-content">
-
     <header class="top-header">
       <h2>ECommerce Management</h2>
     </header>
 
     <section class="page-content">
-
       <router-outlet></router-outlet>
-
     </section>
     <footer class="footer">
       <p>&copy; 2024 ECommerceApp. All rights reserved.</p>
@@ -75,6 +41,5 @@
       <!-- <app-customer-registration></app-customer-registration> -->
     </div>
   </main>
-
 </div>
 <div><h2>Layout Component Bottom</h2></div>
