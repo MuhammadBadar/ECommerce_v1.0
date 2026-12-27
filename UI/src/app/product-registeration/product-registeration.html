@@ -32,6 +32,20 @@
     }
   }
 
+  <label>Product Price</label>
+  <input
+    type="number"
+    class="no-spinner"
+    placeholder="Write product price"
+    [formField]="productForm.productPrice"
+  />
+
+  @if (productForm.productPrice().touched() && productForm.productPrice().invalid()) {
+    @for (error of productForm.productPrice().errors(); track error) {
+      <p class="error">{{ error.message }}</p>
+    }
+  }
+
   <button type="submit" [disabled]="isSubmitting()">
     @if (isSubmitting()) {
       Registering...

@@ -35,7 +35,7 @@ form::before {
 }
 
 form::after {
-  content: "Please enter your details to register.";
+  content: "Please enter the product details to register.";
   display: block;
   /* margin-top: -275px; */
   margin-top: 30px;
@@ -68,6 +68,20 @@ input:focus {
 
 input::placeholder {
   color: #94a3b8;
+}
+
+/* for input[type="number"] */
+/* Chrome, Edge, Safari, Opera */
+.no-spinner::-webkit-outer-spin-button,
+.no-spinner::-webkit-inner-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
+}
+
+/* Firefox */
+.no-spinner[type='number'] {
+  -moz-appearance: textfield;
+  appearance: textfield;
 }
 
 /* Validation messages */

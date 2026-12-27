@@ -6,6 +6,7 @@ interface Product {
   productId: string;
   productName: string;
   productDescription: string;
+  productPrice: number | null;
 }
 
 @Component({
@@ -21,6 +22,7 @@ export class ProductRegisteration {
     productId: '',
     productName: '',
     productDescription: '',
+    productPrice: null,
   });
 
   productForm = form(this.productModel, (path) => {
@@ -34,6 +36,10 @@ export class ProductRegisteration {
 
     required(path.productDescription, {
       message: 'Product Description is required',
+    });
+
+    required(path.productPrice, {
+      message: 'Product Price is required',
     });
   });
 
