@@ -34,7 +34,7 @@ export class CustomerService {
   }
 
   getProducts(): Observable<any> {
-    debugger;
+    
     return this.http.get<any>(this.apiUrl2).pipe(
       
       catchError(error => {
